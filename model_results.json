@@ -1,0 +1,28 @@
+{
+    "Model": "Logistic Regression",
+    "Training Years": "2019-2023",
+    "Testing Year": "2024",
+    "Training Records": 60912,
+    "Testing Records": 11235,
+    "Accuracy": 0.6154873164218959,
+    "Baseline Accuracy": 0.6478860703159769,
+    "Balanced Accuracy": 0.569854607579931,
+    "Precision": 0.6951074772517474,
+    "Recall": 0.7241379310344828,
+    "F1 Score": 0.7093257973354865,
+    "Confusion Matrix": [
+        [
+            1644,
+            2312
+        ],
+        [
+            2008,
+            5271
+        ]
+    ],
+    "Feature Importance": {
+        "Age Group": 4.7,
+        "Breed": 2.66,
+        "Animal Type": 0.54
+    }
+}
