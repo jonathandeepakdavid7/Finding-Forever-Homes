@@ -999,47 +999,77 @@ st.caption(
     "not causal effects or changes in adoption probability."
 )
 
-# 15 Conclusions and limitations
+# 15. Conclusions and limitations
 
 st.divider()
 st.header("What Can Shelter Supporters Learn?")
 
-# Present full-period findings only when all data is selected
+# Show full-period findings only when all data is selected
 if year_range == (2019, 2024) and set(animal_selection) == {"Cat", "Dog"}:
 
     st.write(
         "**Age-related differences:** Dogs under one year had a "
         "65.24% adoption share, compared with 37.20% for dogs "
-        "aged seven or older. This difference suggests that "
-        "outcomes for older dogs deserve closer attention."
+        "aged seven or older. Outcomes for older dogs deserve "
+        "closer attention."
     )
 
     st.write(
         "**Different outcome patterns:** Cats had a higher "
         "transfer share (32.49%), while dogs had a higher "
         "return-to-owner share (18.11%, compared with 3.37% "
-        "for cats). These differences highlight the importance "
-        "of examining outcomes beyond adoption alone."
+        "for cats). Shelter outcomes extend beyond adoption."
+    )
+
+    st.write(
+        "**Breed-related patterns:** German Shepherd Mix had "
+        "a 65.95% adoption share, compared with 47.15% for "
+        "Chihuahua Shorthair. These differences suggest that "
+        "breed-related patterns deserve further investigation."
+    )
+
+    st.write(
+        "**Monthly patterns:** Cats had a 75.32% adoption "
+        "share in December, with 1,947 adoptions among "
+        "2,585 known outcomes across 2019–2024. Monthly "
+        "patterns varied between dogs and cats."
+    )
+
+    st.write(
+        "**Sex and reproductive status:** Adoption shares "
+        "differed substantially by recorded reproductive "
+        "status. However, status was measured at the time "
+        "of outcome and may reflect the adoption process."
     )
 
 else:
     st.write(
-        "The selected data reveal differences in adoption "
-        "shares, animal age groups, and outcome categories. "
-        "Use the charts above to identify which patterns "
-        "deserve further investigation."
+        "The selected data reveal differences across animal "
+        "types, age groups, breeds, months, and outcome "
+        "categories. Explore the charts above to identify "
+        "patterns within the selected records."
     )
 
+# Model results are fixed to the 2024 test set
 st.write(
-    "**Why it matters:** Shelter volunteers and animal welfare "
-    "supporters can use these comparisons to ask more focused "
-    "questions about different animal populations and "
-    "shelter outcomes."
+    "**Classification model:** Logistic regression identified "
+    "Age Group as the strongest predictive contributor among "
+    "the three features examined, followed by Breed and "
+    "Animal Type. However, model accuracy was 61.55%, below "
+    "the 64.79% majority-class baseline on 2024 records."
 )
 
 st.write(
-    "**Important limitation:** These records describe shelter "
-    "outcomes, not necessarily unique animals or every animal "
-    "entering the shelter. The data show patterns and "
-    "associations but do not establish their causes."
+    "**Why it matters:** Shelter volunteers and animal welfare "
+    "supporters can use these findings to investigate which "
+    "animal populations may benefit from additional attention "
+    "and outreach."
+)
+
+st.write(
+    "**Important limitations:** Records represent shelter "
+    "outcomes, not necessarily unique animals. The findings "
+    "show associations rather than causes. The classification "
+    "model is exploratory and should not be used to predict "
+    "individual animals' future adoption outcomes."
 )
