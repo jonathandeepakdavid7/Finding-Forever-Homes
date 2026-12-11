@@ -126,3 +126,11 @@ Although multiple classification methods were compared, none demonstrated strong
 The models are exploratory and should not be used to predict individual animals' future adoption outcomes.
 
 The Streamlit dashboard includes exploratory visualizations, a model performance comparison, and the original Logistic Regression confusion matrix and feature-importance chart.
+
+## AI Use and Disclosure
+
+I used OpenAI's ChatGPT to assist with planning, Python code development, debugging, Streamlit dashboard design, Plotly visualizations, model comparisons, and reviewing the final report.
+
+AI assistance was used in portions of `Animal_Shelter_Analysis.ipynb` and `finding_forever_homes.py`, including data preparation, classification models, and evaluation. ChatGPT also helped improve the organization and clarity of the project's documentation.
+
+I reviewed the code, tested the notebook and Streamlit application, checked the calculations and visualizations, and made decisions about the analysis and presentation. I remain responsible for the project's findings, interpretations, and final submitted work.
