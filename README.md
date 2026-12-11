@@ -21,6 +21,20 @@ The analysis investigates:
 
 An interactive Streamlit dashboard allows users to explore these patterns by selecting different years and animal types.
 
+### Live Dashboard
+
+The interactive Streamlit dashboard is available here:
+
+https://finding-forever-homes-gcxd65pmujxwzuqrbhxycq.streamlit.app/
+
+### Data Source
+
+The dataset was obtained from the City of Austin Open Data Portal:
+
+https://data.austintexas.gov/d/9t4d-g238
+
+The project includes the cleaned dataset, `animal_shelter_clean.csv`, for reproducing the analysis and dashboard.
+
 ### Dataset
 
 **Source:** City of Austin, Austin Animal Center Outcomes
