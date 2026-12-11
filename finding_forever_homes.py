@@ -980,7 +980,7 @@ st.caption(
 
 import plotly.graph_objects as go
 
-st.subheader("How Well Did the Model Classify Outcomes?")
+st.subheader("How Well Did Logistic Regression Classify Outcomes?")
 
 st.write(
     "The confusion matrix compares the model's predictions "
@@ -1005,7 +1005,7 @@ fig_cm = go.Figure(
 )
 
 fig_cm.update_layout(
-    title="Classification Model: Confusion Matrix (2024)",
+    title="Logistic Regression: Confusion Matrix (2024)",
     xaxis_title="Predicted Outcome",
     yaxis_title="Actual Outcome",
     height=450,
@@ -1024,7 +1024,7 @@ st.caption(
 
 # 15. Classification model feature importance
 
-st.subheader("Which Features Contribute Most to Classification?")
+st.subheader("Which Features Contribute Most to Logistic Regression?")
 
 st.write(
     "Permutation importance measures how much the model's "
