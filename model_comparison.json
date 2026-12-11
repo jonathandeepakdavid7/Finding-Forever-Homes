@@ -1,0 +1,75 @@
+{
+    "Training Years": "2019-2023",
+    "Testing Year": "2024",
+    "Training Records": 60912,
+    "Testing Records": 11235,
+    "Features": [
+        "Animal Type",
+        "Age Group",
+        "Breed"
+    ],
+    "Performance Comparison": [
+        {
+            "Model": "Always-Adoption Baseline",
+            "Accuracy (%)": 64.79,
+            "Balanced Accuracy (%)": 50.0,
+            "F1 Score (%)": 78.63
+        },
+        {
+            "Model": "Logistic Regression",
+            "Accuracy (%)": 61.55,
+            "Balanced Accuracy (%)": 56.99,
+            "F1 Score (%)": 70.93
+        },
+        {
+            "Model": "Decision Tree",
+            "Accuracy (%)": 61.89,
+            "Balanced Accuracy (%)": 56.28,
+            "F1 Score (%)": 71.89
+        },
+        {
+            "Model": "Random Forest",
+            "Accuracy (%)": 64.99,
+            "Balanced Accuracy (%)": 51.22,
+            "F1 Score (%)": 78.35
+        }
+    ],
+    "Classification Errors": [
+        {
+            "Model": "Always-Adoption Baseline",
+            "Correct Other": 0,
+            "Other Predicted Adoption": 3956,
+            "Adoption Predicted Other": 0,
+            "Correct Adoption": 7279,
+            "Other Recall (%)": 0.0,
+            "Adoption Recall (%)": 100.0
+        },
+        {
+            "Model": "Logistic Regression",
+            "Correct Other": 1644,
+            "Other Predicted Adoption": 2312,
+            "Adoption Predicted Other": 2008,
+            "Correct Adoption": 5271,
+            "Other Recall (%)": 41.56,
+            "Adoption Recall (%)": 72.41
+        },
+        {
+            "Model": "Decision Tree",
+            "Correct Other": 1477,
+            "Other Predicted Adoption": 2479,
+            "Adoption Predicted Other": 1803,
+            "Correct Adoption": 5476,
+            "Other Recall (%)": 37.34,
+            "Adoption Recall (%)": 75.23
+        },
+        {
+            "Model": "Random Forest",
+            "Correct Other": 184,
+            "Other Predicted Adoption": 3772,
+            "Adoption Predicted Other": 161,
+            "Correct Adoption": 7118,
+            "Other Recall (%)": 4.65,
+            "Adoption Recall (%)": 97.79
+        }
+    ]
+}

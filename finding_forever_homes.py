@@ -897,7 +897,86 @@ st.info(
     "individual animals' future adoption outcomes."
 )
 
-# 13. Classification model confusion matrix
+# 13. Classification model performance comparison
+
+st.subheader("How Do Different Classification Models Compare?")
+
+st.write(
+    "Three classification models were evaluated using the "
+    "same 2024 testing dataset: Logistic Regression, "
+    "Decision Tree, and Random Forest. An always-adoption "
+    "baseline is included for comparison."
+)
+
+# Load the model comparison results exported from Jupyter
+with open("model_comparison.json", "r") as file:
+    comparison_results = json.load(file)
+
+# Convert saved results into a DataFrame
+comparison_df = pd.DataFrame(
+    comparison_results["Performance Comparison"]
+)
+
+# Prepare accuracy and balanced accuracy for visualization
+comparison_chart = comparison_df.melt(
+    id_vars="Model",
+    value_vars=[
+        "Accuracy (%)",
+        "Balanced Accuracy (%)"
+    ],
+    var_name="Evaluation Metric",
+    value_name="Score (%)"
+)
+
+# Create a grouped bar chart
+fig_comparison = px.bar(
+    comparison_chart,
+    x="Model",
+    y="Score (%)",
+    color="Evaluation Metric",
+    barmode="group",
+    text="Score (%)",
+    color_discrete_map={
+        "Accuracy (%)": "#3978A8",
+        "Balanced Accuracy (%)": "#D58E47"
+    }
+)
+
+# Format the graph
+fig_comparison.update_traces(
+    texttemplate="%{text:.2f}%",
+    textposition="outside"
+)
+
+fig_comparison.update_layout(
+    title="Classification Model Performance (2024)",
+    xaxis_title="Classification Model",
+    yaxis_title="Score (%)",
+    yaxis_range=[0, 105],
+    template="plotly_white",
+    height=500,
+    legend_title_text="Evaluation Metric"
+)
+
+st.plotly_chart(fig_comparison, use_container_width=True)
+
+# Explain the results
+st.write(
+    "**Key finding:** Random Forest achieved the highest "
+    "overall accuracy (64.99%), but only slightly exceeded "
+    "the always-adoption baseline (64.79%). Logistic Regression "
+    "achieved the highest balanced accuracy (56.99%), "
+    "indicating better recognition of both outcome classes."
+)
+
+st.caption(
+    "All results use the fixed 2024 test dataset. "
+    "These scores do not change with the dashboard filters. "
+    "Higher overall accuracy does not necessarily mean "
+    "better classification of both outcome classes."
+)
+
+# 14. Classification model confusion matrix
 
 import plotly.graph_objects as go
 
@@ -943,7 +1022,7 @@ st.caption(
     "incorrect classifications."
 )
 
-# 14. Classification model feature importance
+# 15. Classification model feature importance
 
 st.subheader("Which Features Contribute Most to Classification?")
 
@@ -999,7 +1078,7 @@ st.caption(
     "not causal effects or changes in adoption probability."
 )
 
-# 15. Conclusions and limitations
+# 16. Conclusions and limitations
 
 st.divider()
 st.header("What Can Shelter Supporters Learn?")
@@ -1073,3 +1152,4 @@ st.write(
     "model is exploratory and should not be used to predict "
     "individual animals' future adoption outcomes."
 )
+
